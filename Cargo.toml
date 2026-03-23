@@ -1,0 +1,3 @@
+[workspace]
+members = ["notes", "todo-bg"]
+resolver = "2"
